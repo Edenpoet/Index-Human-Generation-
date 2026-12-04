@@ -1,0 +1,71 @@
+{
+  "project": "Index-Human-Algorithm",
+  "system": "Cognition Illustrations",
+  "component": "Topology Class Compiler",
+  "version": "0.1",
+  "status": "Proposed",
+  "source_corpus": {
+    "type": "Handmade geometric pattern dataset",
+    "creation_method": "Manual human-generated drawings",
+    "target_size": 1000,
+    "current_size": 402,
+    "classification_status": "Pending dataset completion and analysis"
+  },
+  "compiler": {
+    "name": "Human Pattern Topology Compiler",
+    "input": "Digitized handmade patterns",
+    "classification_basis": "Visible geometric and topological characteristics",
+    "processing_stage": "Future implementation",
+    "output": "Topology class assignments and structural descriptions",
+    "automated_generation": false
+  },
+  "topology_classes": [
+    {
+      "class": "Ω-ORGANIC",
+      "count": null,
+      "description": "Dense, high-entropy branching"
+    },
+    {
+      "class": "Ω-CROSS",
+      "count": null,
+      "description": "Axially balanced, centered"
+    },
+    {
+      "class": "Ω-MANDALA",
+      "count": null,
+      "description": "Radially symmetric field"
+    },
+    {
+      "class": "Ω-LATTICE",
+      "count": null,
+      "description": "Open symmetric grid"
+    },
+    {
+      "class": "Ω-FIELD",
+      "count": null,
+      "description": "Diffuse low-density"
+    },
+    {
+      "class": "Ω-ASYMMETRIC",
+      "count": null,
+      "description": "Deliberately unbalanced"
+    },
+    {
+      "class": "Ω-WEAVE",
+      "count": null,
+      "description": "Interlocked, no focal center"
+    },
+    {
+      "class": "Ω-TREE",
+      "count": null,
+      "description": "Pure open branching"
+    }
+  ],
+  "classification_rules": {
+    "multiple_classes_allowed": true,
+    "unclassified_patterns_allowed": true,
+    "counts_require_dataset_analysis": true,
+    "classification_must_be_supported_by_visual_evidence": true
+  },
+  "future_objective": "Develop a classification and processing system based on the completed 1000-pattern handmade corpus."
+}

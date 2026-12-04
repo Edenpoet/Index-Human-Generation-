@@ -1,0 +1,22 @@
+Card Number,Collection Status,Primary Family,Secondary Family,Visual Description,Symmetry or Organization,Additional Notes
+1,Existing - cataloguing pending,,,,,
+2,Existing - cataloguing pending,,,,,
+3,Existing - cataloguing pending,,,,,
+4,Existing - cataloguing pending,,,,,
+5,Existing - cataloguing pending,,,,,
+6,Existing - cataloguing pending,,,,,
+7,Existing - cataloguing pending,,,,,
+8,Existing - cataloguing pending,,,,,
+9,Existing - cataloguing pending,,,,,
+10,Existing - cataloguing pending,,,,,
+...
+402,Existing - cataloguing pending,,,,,
+403,Reserved - not yet drawn,,,,,
+404,Reserved - not yet drawn,,,,,
+405,Reserved - not yet drawn,,,,,
+406,Reserved - not yet drawn,,,,,
+407,Reserved - not yet drawn,,,,,
+408,Reserved - not yet drawn,,,,,
+...
+1000,Reserved - not yet drawn,,,,,
+
