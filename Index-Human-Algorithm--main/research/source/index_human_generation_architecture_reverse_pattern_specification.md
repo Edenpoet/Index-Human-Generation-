@@ -47,44 +47,7 @@ The physical corpus is actively under construction toward a closed basis of **1,
 
 ---
 
-## 3. Repository Directory Map
-
-This structure integrates the existing `Index-Human-Algorithm--main` archive with the new `source/` interactive observatory and the `research/` Reverse Pattern Theorem paper:
-
-```text
-Index-Human-Generation--main/
-├── README.md                                              # Master architecture & reverse-compilation guide
-├── source/
-│   └── reverse_pattern_observatory.html                   # Interactive 3D data schema, index card & topology viewer
-└── Index-Human-Algorithm--main/
-    ├── Patterns/
-    │   └── IC-001/ ... IC-402/                            # Individual card folders (original.jpg + metadata.json)
-    ├── documentation/
-    │   ├── changelog.md                                   # Corpus revision history
-    │   └── methodology.md                                 # Hand-etching and grid construction protocol
-    ├── metadata/
-    │   ├── Card Number Collection.txt                     # Sequential card registry
-    │   ├── Index.md                                       # Master human-readable index
-    │   ├── index.csv                                      # Tabular corpus telemetry
-    │   ├── taxonomy.md                                    # Topological & structural classification rules
-    │   └── topology/
-    │       ├── compiler schema                            # Structural extraction rules for pattern-to-binary compilation
-    │       └── topology_classes.json                      # Formal topological class definitions
-    └── research/
-        ├── reverse_pattern_theorem.html                   # The Reverse Pattern Theorem (Research Paper)
-        ├── Index-Human-Algorithm-Research-Paper-1.pdf     # Foundational paper
-        ├── geometric generation/
-        │   ├── Human_Geometric_Pattern_Generation_and_Relational_Structure.md
-        │   ├── Human_Geometric_Pattern_Generation_and_Relational_Structure.pdf
-        │   └── Reverse_Geometric_Formalization_Revised.pdf
-        └── images/
-            └── neural map/
-                └── My neural map.png                      # Cognitive spatial mapping artifact
-```
-
----
-
-## 4. Relational Cadence Across Derivative Methods
+## 3. Relational Cadence Across Derivative Methods
 
 Why does a hand-etched corpus of 1,000 grid patterns intersect with formal mathematics—such as asymptotic tensor spectrum geometry, convex hull mean width $W(S)$, and discrete exterior calculus?
 
@@ -93,7 +56,7 @@ Why does a hand-etched corpus of 1,000 grid patterns intersect with formal mathe
 
 ---
 
-## 5. How AI & Formal Theorem Provers (Lean 4) Can Build on This Corpus
+## 4. How AI & Formal Theorem Provers (Lean 4) Can Build on This Corpus
 
 The human originator intentionally focuses 100% on pure spatial-topological creation rather than writing formal proof scripts. However, the repository is engineered so that **AI systems and mathematicians** can formalize it downstream:
 
