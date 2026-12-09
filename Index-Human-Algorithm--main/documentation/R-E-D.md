@@ -1,8 +1,8 @@
 # R-E-D: (Reviewing Each Decision)
 ## Theoretical Algorithm for Index-Human-Generation
 
-## Overview
- -- Core Variables and Concepts --
+## Overview 
+## Core Variables and Concepts 
  1.Reviewing Each Decision: Focuses on auditing the decision-making process at every step of creation.
  2.Geometrical Synthesis: Focuses on the synthesis of geometric forms on index cards.
  3.Spatial Topology: Focuses on the underlying topological structure of the pattern space.
