@@ -15,4 +15,5 @@
  11. **Euclidean Geometry:** Relating the drawing's physical space to its physical reality.
  12. **Topological Spatial Data:** The structural elements that define the patterns organization.
  13. **Spatial Origami:** The spatial arrangement and folding of the patterns on the card.
+  
  This document is a theoretical algorithm for understanding and managing the variables within the Index-Human-Generation project.
